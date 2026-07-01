@@ -1,0 +1,8 @@
+ShopEasy Payment Help
+
+If payment failed, please retry after 30 minutes.
+Do not retry immediately as it may cause double deduction.
+If amount was deducted but order not placed, it will auto refund in 7 days.
+We accept UPI, credit card, debit card, net banking and wallets.
+EMI options available on orders above Rs 3000.
+For payment disputes contact your bank with transaction ID.
